@@ -39,8 +39,8 @@ export const sections = [
       {
         title: 'Currently',
         meta: '2026',
-        text: 'Research in automatic music transcription.',
-        links: [{ label: 'Learn More', href: 'https://github.com/Exoplanetarium/LiveScore' }, { label: 'View the Paper', href: 'https://github.com/Exoplanetarium/LiveScore/blob/master/Audio_to_Score.pdf' }],
+        text: 'Making an engineering course disguised as a circuit sim for my brother',
+        links: [{ label: 'Learn More', href: 'https://github.com/Exoplanetarium/SecretProject' }],
       },
     ],
   },
@@ -122,6 +122,12 @@ export const sections = [
         meta: 'ReactJS · AI',
         text: 'AI-powered Chrome extension that helps make corporate sustainability reports easy to understand.',
         links: [{ label: 'Source', href: 'https://github.com/Exoplanetarium/Crystal' }],
+      },
+      {
+        title: 'LiveScore',
+        meta: 'Python',
+        text: 'Research in automatic music transcription.',
+        links: [{ label: 'Learn More', href: 'https://github.com/Exoplanetarium/LiveScore' }, { label: 'View the Paper', href: 'https://github.com/Exoplanetarium/LiveScore/blob/master/Audio_to_Score.pdf' }],
       },
     ],
   },
